@@ -1,0 +1,13 @@
+# ADB tools (large binaries, not needed in repo)
+platform-tools/
+platform-tools.zip
+
+# Raw device dump (large file, contains private phone data)
+raw_usage.txt
+app_events.txt
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+.env

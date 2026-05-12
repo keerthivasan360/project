@@ -1,0 +1,40 @@
+package,app_name,launch_count,last_used,days_since_use,recency_score,frequency_score,priority_score
+com.instagram.android,Instagram,35,2026-05-12 21:40:56,0,1.0,1.0,1.0
+com.whatsapp,WhatsApp,25,2026-05-12 21:17:42,0,1.0,0.7143,0.8286
+com.snapchat.android,Snapchat,18,2026-05-12 21:30:33,0,1.0,0.5143,0.7086
+com.oplus.dialer,Dialer,13,2026-05-12 19:58:44,0,1.0,0.3714,0.6228
+com.google.android.gm,Gmail,9,2026-05-12 20:10:02,0,1.0,0.2571,0.5543
+com.google.android.youtube,YouTube,9,2026-05-12 20:17:24,0,1.0,0.2571,0.5543
+com.android.chrome,Chrome,6,2026-05-12 19:02:36,0,1.0,0.1714,0.5028
+com.linkedin.android,LinkedIn,5,2026-05-12 19:55:23,0,1.0,0.1429,0.4857
+in.startv.hotstar,Hotstar,4,2026-05-12 21:53:54,0,1.0,0.1143,0.4686
+com.google.android.googlequicksearchbox,Googlequicksearchbox,4,2026-05-12 21:23:42,0,1.0,0.1143,0.4686
+com.google.android.apps.nbu.paisa.user,User,4,2026-05-12 18:42:10,0,1.0,0.1143,0.4686
+com.ecffri.arrows,Arrows,4,2026-05-12 20:50:06,0,1.0,0.1143,0.4686
+com.brave.browser,Browser,3,2026-05-12 11:33:34,0,1.0,0.0857,0.4514
+com.oneplus.filemanager,Filemanager,3,2026-05-12 11:39:14,0,1.0,0.0857,0.4514
+org.videolan.vlc,Vlc,3,2026-05-12 11:39:13,0,1.0,0.0857,0.4514
+com.oneplus.deskclock,Deskclock,3,2026-05-12 20:05:05,0,1.0,0.0857,0.4514
+com.android.settings,Settings,3,2026-05-12 22:34:13,0,1.0,0.0857,0.4514
+com.myairtelapp,Myairtelapp,3,2026-05-12 18:42:25,0,1.0,0.0857,0.4514
+com.oplus.games,Games,3,2026-05-12 20:48:54,0,1.0,0.0857,0.4514
+com.pinterest,Pinterest,2,2026-05-11 23:15:12,0,1.0,0.0571,0.4343
+com.google.android.permissioncontroller,Permissioncontroller,2,2026-05-12 18:40:30,0,1.0,0.0571,0.4343
+com.reddit.frontpage,Frontpage,2,2026-05-12 09:18:58,0,1.0,0.0571,0.4343
+com.oplus.camera,Camera,2,2026-05-12 21:40:52,0,1.0,0.0571,0.4343
+com.coloros.assistantscreen,Assistantscreen,2,2026-05-12 22:33:39,0,1.0,0.0571,0.4343
+com.google.android.apps.youtube.music,YouTube Music,2,2026-05-12 10:51:33,0,1.0,0.0571,0.4343
+com.heytap.browser,Browser,2,2026-05-12 18:38:06,0,1.0,0.0571,0.4343
+money.super.payments,Payments,2,2026-05-12 19:04:21,0,1.0,0.0571,0.4343
+com.axis.mobile,Axis,1,2026-05-11 22:49:49,0,1.0,0.0286,0.4172
+com.android.vending,Vending,1,2026-05-11 23:13:24,0,1.0,0.0286,0.4172
+com.google.android.apps.wellbeing,Wellbeing,1,2026-05-12 09:00:23,0,1.0,0.0286,0.4172
+com.google.android.photopicker,Photopicker,1,2026-05-12 09:02:28,0,1.0,0.0286,0.4172
+com.coloros.video,Video,1,2026-05-12 09:51:39,0,1.0,0.0286,0.4172
+com.flipkart.android,Flipkart,1,2026-05-12 10:10:18,0,1.0,0.0286,0.4172
+com.oplus.screenshot,Screenshot,1,2026-05-12 10:51:29,0,1.0,0.0286,0.4172
+com.google.android.calendar,Google Calendar,1,2026-05-12 17:57:44,0,1.0,0.0286,0.4172
+com.oneplus.calculator,Calculator,1,2026-05-12 18:59:20,0,1.0,0.0286,0.4172
+com.twitter.android,Twitter/X,1,2026-05-12 20:17:13,0,1.0,0.0286,0.4172
+com.google.android.inputmethod.latin,Latin,1,2026-05-12 21:17:41,0,1.0,0.0286,0.4172
+com.oplus.wirelesssettings,Wirelesssettings,1,2026-05-12 22:34:10,0,1.0,0.0286,0.4172

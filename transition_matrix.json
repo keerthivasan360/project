@@ -1,0 +1,196 @@
+{
+  "Hotstar": {
+    "Instagram": 0.25,
+    "Axis": 0.25,
+    "LinkedIn": 0.25,
+    "Assistantscreen": 0.25
+  },
+  "Instagram": {
+    "WhatsApp": 0.2571,
+    "Snapchat": 0.2571,
+    "Googlequicksearchbox": 0.0857,
+    "Hotstar": 0.0571,
+    "Gmail": 0.0571,
+    "Dialer": 0.0571,
+    "Vending": 0.0286,
+    "Browser": 0.0286,
+    "Camera": 0.0286,
+    "Filemanager": 0.0286,
+    "YouTube Music": 0.0286,
+    "LinkedIn": 0.0286,
+    "YouTube": 0.0286,
+    "Twitter/X": 0.0286
+  },
+  "Axis": {
+    "Browser": 1.0
+  },
+  "Browser": {
+    "Dialer": 0.4,
+    "WhatsApp": 0.4,
+    "Instagram": 0.2
+  },
+  "Vending": {
+    "Pinterest": 1.0
+  },
+  "Pinterest": {
+    "Permissioncontroller": 0.5,
+    "Hotstar": 0.5
+  },
+  "Permissioncontroller": {
+    "Pinterest": 0.5,
+    "Myairtelapp": 0.5
+  },
+  "LinkedIn": {
+    "Instagram": 0.4,
+    "Photopicker": 0.2,
+    "WhatsApp": 0.2,
+    "Gmail": 0.2
+  },
+  "Dialer": {
+    "WhatsApp": 0.3077,
+    "YouTube": 0.1538,
+    "Snapchat": 0.1538,
+    "Gmail": 0.0769,
+    "Chrome": 0.0769,
+    "Google Calendar": 0.0769,
+    "Deskclock": 0.0769,
+    "Instagram": 0.0769
+  },
+  "WhatsApp": {
+    "Instagram": 0.36,
+    "Browser": 0.12,
+    "Dialer": 0.08,
+    "User": 0.08,
+    "Wellbeing": 0.04,
+    "Flipkart": 0.04,
+    "Vlc": 0.04,
+    "Snapchat": 0.04,
+    "YouTube": 0.04,
+    "Chrome": 0.04,
+    "Myairtelapp": 0.04,
+    "Games": 0.04,
+    "Latin": 0.04
+  },
+  "Wellbeing": {
+    "LinkedIn": 1.0
+  },
+  "Photopicker": {
+    "LinkedIn": 1.0
+  },
+  "Googlequicksearchbox": {
+    "Instagram": 0.5,
+    "Snapchat": 0.5
+  },
+  "Snapchat": {
+    "Instagram": 0.3889,
+    "YouTube": 0.1667,
+    "WhatsApp": 0.1667,
+    "Frontpage": 0.1111,
+    "Calculator": 0.0556,
+    "Gmail": 0.0556,
+    "Camera": 0.0556
+  },
+  "Frontpage": {
+    "Snapchat": 0.5,
+    "Instagram": 0.5
+  },
+  "Camera": {
+    "Gmail": 0.5,
+    "Instagram": 0.5
+  },
+  "Gmail": {
+    "Chrome": 0.3333,
+    "Dialer": 0.3333,
+    "Instagram": 0.2222,
+    "WhatsApp": 0.1111
+  },
+  "Filemanager": {
+    "Video": 0.3333,
+    "Vlc": 0.3333,
+    "WhatsApp": 0.3333
+  },
+  "Video": {
+    "Filemanager": 1.0
+  },
+  "Vlc": {
+    "Assistantscreen": 0.3333,
+    "Instagram": 0.3333,
+    "Filemanager": 0.3333
+  },
+  "Assistantscreen": {
+    "Instagram": 0.5,
+    "Settings": 0.5
+  },
+  "Flipkart": {
+    "Instagram": 1.0
+  },
+  "YouTube": {
+    "Snapchat": 0.3333,
+    "Instagram": 0.1111,
+    "Vlc": 0.1111,
+    "Gmail": 0.1111,
+    "Dialer": 0.1111,
+    "LinkedIn": 0.1111,
+    "Games": 0.1111
+  },
+  "YouTube Music": {
+    "Screenshot": 0.5,
+    "YouTube": 0.5
+  },
+  "Screenshot": {
+    "YouTube Music": 1.0
+  },
+  "Chrome": {
+    "Gmail": 0.3333,
+    "Dialer": 0.3333,
+    "WhatsApp": 0.1667,
+    "Payments": 0.1667
+  },
+  "Google Calendar": {
+    "Deskclock": 1.0
+  },
+  "Deskclock": {
+    "Dialer": 0.3333,
+    "Instagram": 0.3333,
+    "Arrows": 0.3333
+  },
+  "User": {
+    "WhatsApp": 0.5,
+    "Settings": 0.25,
+    "Myairtelapp": 0.25
+  },
+  "Settings": {
+    "User": 0.5,
+    "Wirelesssettings": 0.5
+  },
+  "Myairtelapp": {
+    "Permissioncontroller": 0.3333,
+    "User": 0.3333,
+    "Instagram": 0.3333
+  },
+  "Calculator": {
+    "Payments": 1.0
+  },
+  "Payments": {
+    "Chrome": 0.5,
+    "Instagram": 0.5
+  },
+  "Games": {
+    "Arrows": 1.0
+  },
+  "Arrows": {
+    "Deskclock": 0.25,
+    "Instagram": 0.25,
+    "Games": 0.25,
+    "Googlequicksearchbox": 0.25
+  },
+  "Twitter/X": {
+    "YouTube": 1.0
+  },
+  "Latin": {
+    "WhatsApp": 1.0
+  },
+  "Wirelesssettings": {
+    "Settings": 1.0
+  }
+}
